@@ -1,0 +1,12 @@
+rule "bein121 pamphlets locations"
+  when
+    (exists "852.c.beingen")
+    OR
+    (exists "852.c.bein121")
+  then
+    removeSubfield "852.c"
+    removeSubfield "852.b"
+    addSubfield "852.b.lsf"
+    addSubfield "852.c.lsfbeir"
+    moveSubfieldsToEndOfField "852" "d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z"
+end

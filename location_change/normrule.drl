@@ -1,0 +1,103 @@
+rule "x.beinycal"
+  when
+    (exists "852.c.beinycal")
+    OR
+    (exists "852.c.beintsa")
+    OR
+    (exists "852.c.lsfbeiar")
+    AND
+    (not exists "852.x.beinycal")
+    AND
+    (not exists "852.x.beinjwj")
+  then
+    addSubfield "852.x.beinjwj" if (exists "852.h.JWJ*")
+    addSubfield "852.x.beinycal" if (not exists "852.h.JWJ*")
+    moveSubfieldsToEndOfField "852" "y,z"
+end
+
+rule "x.beinycgl"
+  when
+    (exists "852.c.beinycgl")
+    OR
+    (exists "852.c.beintsg")
+    OR
+    (exists "852.c.lsfbeigr")
+  then
+    addSubfield "852.x.beinycgl" if (not exists "852.x.beinycgl")
+    moveSubfieldsToEndOfField "852" "y,z"
+end
+
+rule "x.beinosb"
+  when
+    (exists "852.c.beinosbl")
+    OR
+    (exists "852.c.beintso")
+    OR
+    (exists "852.c.lsfbeior")
+  then
+    addSubfield "852.x.beinosb" if (not exists "852.x.beinosb")
+    moveSubfieldsToEndOfField "852" "y,z"
+end
+
+rule "x.beinwa"
+  when
+    (exists "852.c.beinwa")
+    OR
+    (exists "852.c.beintsw")
+    OR
+    (exists "852.c.lsfbeiwr")
+  then
+    addSubfield "852.x.beinwa" if (not exists "852.x.beinwa")
+    moveSubfieldsToEndOfField "852" "y,z"
+end
+
+rule "bein121 locations"
+  when
+    (exists "852.c.beinycal")
+    OR
+    (exists "852.c.beinycgl")
+    OR
+    (exists "852.c.beinosb")
+    OR
+    (exists "852.c.beinwa")
+    OR
+    (exists "852.c.beingen")
+  then
+    removeSubfield "852.c"
+    addSubfield "852.c.bein121"
+    moveSubfieldsToEndOfField "852" "d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z"
+end
+
+rule "beints locations"
+  when
+    (exists "852.c.beintsa")
+    OR
+    (exists "852.c.beintsg")
+    OR
+    (exists "852.c.beintso")
+    OR
+    (exists "852.c.beintsw")
+    OR
+    (exists "852.c.beints")
+  then
+    removeSubfield "852.c"
+    removeSubfield "852.b"
+    addSubfield "852.b.lsf"
+    addSubfield "852.c.lsfbeir"
+    moveSubfieldsToEndOfField "852" "d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z"
+end
+
+rule "lsfbeir locations"
+  when
+    (exists "852.c.lsfbeiar")
+    OR
+    (exists "852.c.lsfbeigr")
+    OR
+    (exists "852.c.lsfbeior")
+    OR
+    (exists "852.c.lsfbeiwr")
+  then
+    removeSubfield "852.c"
+    addSubfield "852.c.lsfbeir"
+    moveSubfieldsToEndOfField "852" "d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z"
+end
