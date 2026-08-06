@@ -14,4 +14,4 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | [Microfilm Notes](/microfilm_notes) | Kylene Hutchinson | ArchivesSpace | Return a report of microfilm notes. |
 | [Single-Item Manuscripts Reports](/single_item_manuscripts_reports) | Kylene Hutchinson | Alma | Return reports of single-item manuscript records with 655 or 69x fields. |
 | [Temporary Location Widget](/temporary_location_widget) | Kylene Hutchinson | Alma | Creates a report widget for Alma that returns counts by material type or Acquisition Year and Month, sorted by call number type. Clicking on a count returns an expanded report with MMS IDs, Holding IDs, and Barcodes. |
-| [YCBA Scope Remediation](/ycba_scope_remeditation) | Kylene Hutchinson | ArchivesSpace | Archival Object's scope and physical description notes were fixed. |
+| [YCBA Scope Remediation](/ycba_scope_remediation) | Kylene Hutchinson | ArchivesSpace | Archival Object's scope and physical description notes were fixed. |
