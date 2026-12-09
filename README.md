@@ -10,7 +10,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | Name | Contributors | System | Notes |
 | ---- | ------------ | ------ | ---- |
 | [121 Pamphlets](/121_college_pamphlets) | Kylene Hutchinson | Alma | Updates the Library and Location of Holding Records from a scanned list of barcodes. |
-| [Digital Copy Alt Form Notes](/digital_copy_alt_form_notes) | Will Nyarko | ArchivesSpace | Updated digital-copy request wording on 7,991 archival objects. |
+| [Digital Copy Alt Form Notes](/digital_copy_alt_form_notes) | Will Nyarko | ArchivesSpace | Updated digital-copy request wording on MSSA archival objects. |
 | [Location Change](/location_change) | Kylene Hutchinson | Alma | Updates Holdings locations to new locations without any accidental merges. |
 | [Microfilm Notes](/microfilm_notes) | Kylene Hutchinson | ArchivesSpace | Return a report of microfilm notes. |
 | [Single-Item Manuscripts Reports](/single_item_manuscripts_reports) | Kylene Hutchinson | Alma | Return reports of single-item manuscript records with 655 or 69x fields. |
