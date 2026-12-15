@@ -10,6 +10,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | Name | Contributors | System | Notes |
 | ---- | ------------ | ------ | ---- |
 | [121 Pamphlets](/121_college_pamphlets) | Kylene Hutchinson | Alma | Updates the Library and Location of Holding Records from a scanned list of barcodes. |
+| [Beinecke PDF Requesting Instructions](/beinecke_pdf_requesting_instructions) | Will Nyarko | ArchivesSpace / EAD3-to-PDF-UA | Proposed a stylesheet change directing both reading-room and reproduction requests to Archives at Yale. |
 | [Digital Copy Alt Form Notes](/digital_copy_alt_form_notes) | Will Nyarko | ArchivesSpace | Updated digital-copy request wording on MSSA archival objects. |
 | [Location Change](/location_change) | Kylene Hutchinson | Alma | Updates Holdings locations to new locations without any accidental merges. |
 | [Microfilm Notes](/microfilm_notes) | Kylene Hutchinson | ArchivesSpace | Return a report of microfilm notes. |
