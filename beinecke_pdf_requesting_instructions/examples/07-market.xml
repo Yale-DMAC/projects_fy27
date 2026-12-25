@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictional test fragment. Repository numbers are inputs to the example. -->
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <control><recordid></recordid></control>
+  <archdesc level="collection" altrender="/repositories/11/resources/990007">
+    <did><unittitle>Market papers</unittitle></did>
+    <dsc>
+      <c level="file"><did><unittitle>Fictional field notes</unittitle></did></c>
+    </dsc>
+  </archdesc>
+</ead>
