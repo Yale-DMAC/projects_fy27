@@ -15,6 +15,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | [Digital Copy Alt Form Notes](/digital_copy_alt_form_notes) | Will Nyarko | ArchivesSpace | Updated digital-copy request wording on MSSA archival objects. |
 | [Fortunoff Testimony EAD3 Exports](/fortunoff_testimony_ead) | Will Nyarko | ArchivesSpace / EAD3 / Python | RITM0457418. Verified 4,550 EAD3 files and identified at least 250 descriptions that changed after export. Includes offline tools and fictional examples for checking a ZIP and comparing two exports. |
 | [Location Change](/location_change) | Kylene Hutchinson | Alma | Updates Holdings locations to new locations without any accidental merges. |
+| [Malcolm McLaren papers EAD conversion](/malcolm_mclaren_papers_ead_conversion) | Will Nyarko | Yale Custom 1.0 / oXygen | RITM0459280. Troubleshot Excel hierarchy fields and folder-to-box references during EAD conversion. |
 | [Microfilm Notes](/microfilm_notes) | Kylene Hutchinson | ArchivesSpace | Return a report of microfilm notes. |
 | [Single-Item Manuscripts Reports](/single_item_manuscripts_reports) | Kylene Hutchinson | Alma | Return reports of single-item manuscript records with 655 or 69x fields. |
 | [Temporary Location Widget](/temporary_location_widget) | Kylene Hutchinson | Alma | Creates a report widget for Alma that returns counts by material type or Acquisition Year and Month, sorted by call number type. Clicking on a count returns an expanded report with MMS IDs, Holding IDs, and Barcodes. |
