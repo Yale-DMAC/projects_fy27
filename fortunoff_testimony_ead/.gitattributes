@@ -1,0 +1,2 @@
+examples/xml/*.xml text eol=lf
+examples/later/*.xml text eol=lf

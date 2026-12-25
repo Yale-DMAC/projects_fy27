@@ -13,6 +13,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | [Assigning and Verifying Repository Access](/archivespace_repository_access) | Will Nyarko | ArchivesSpace | RITM0447916. Verified viewing permissions for 14 accounts across two repositories. Includes a reusable checklist and fictional examples for checking new and existing group memberships. |
 | [Beinecke PDF Requesting Instructions](/beinecke_pdf_requesting_instructions) | Will Nyarko | ArchivesSpace / EAD3-to-PDF-UA | Proposed a stylesheet change directing both reading-room and reproduction requests to Archives at Yale. |
 | [Digital Copy Alt Form Notes](/digital_copy_alt_form_notes) | Will Nyarko | ArchivesSpace | Updated digital-copy request wording on MSSA archival objects. |
+| [Fortunoff Testimony EAD3 Exports](/fortunoff_testimony_ead) | Will Nyarko | ArchivesSpace / EAD3 / Python | RITM0457418. Verified 4,550 EAD3 files and identified at least 250 descriptions that changed after export. Includes offline tools and fictional examples for checking a ZIP and comparing two exports. |
 | [Location Change](/location_change) | Kylene Hutchinson | Alma | Updates Holdings locations to new locations without any accidental merges. |
 | [Microfilm Notes](/microfilm_notes) | Kylene Hutchinson | ArchivesSpace | Return a report of microfilm notes. |
 | [Single-Item Manuscripts Reports](/single_item_manuscripts_reports) | Kylene Hutchinson | Alma | Return reports of single-item manuscript records with 655 or 69x fields. |

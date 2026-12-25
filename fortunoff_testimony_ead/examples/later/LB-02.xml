@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <archdesc level="item">
+    <did>
+      <unitid>LB-02</unitid>
+      <unittitle>Winter crossings</unittitle>
+    </did>
+    <relatedmaterial>
+      <p>See also The lighthouse crew (LB-03).</p>
+    </relatedmaterial>
+    <dsc>
+      <c level="file">
+        <did>
+          <unitid>LB-02-A</unitid>
+          <unittitle>Ice on the pier</unittitle>
+        </did>
+      </c>
+    </dsc>
+  </archdesc>
+</ead>

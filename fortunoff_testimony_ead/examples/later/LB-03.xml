@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <archdesc level="item">
+    <did>
+      <unitid>LB-03</unitid>
+      <unittitle>The lighthouse crew</unittitle>
+    </did>
+  </archdesc>
+</ead>
