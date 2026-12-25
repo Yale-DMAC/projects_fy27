@@ -1,5 +1,5 @@
 # SCMS FY27 Project Repo
-Last updated 12/08/2026 by Will Nyarko
+Last updated 12/25/2026 by Will Nyarko
 
 ## Overview
 These are projects and tasks worked on by the SCMS unit during the Fiscal Year July 2026 - June 2027.  
@@ -10,6 +10,7 @@ These are projects and tasks worked on by the SCMS unit during the Fiscal Year J
 | Name | Contributors | System | Notes |
 | ---- | ------------ | ------ | ---- |
 | [121 Pamphlets](/121_college_pamphlets) | Kylene Hutchinson | Alma | Updates the Library and Location of Holding Records from a scanned list of barcodes. |
+| [Assigning and Verifying Repository Access](/archivespace_repository_access) | Will Nyarko | ArchivesSpace | RITM0447916. Verified viewing permissions for 14 accounts across two repositories. Includes a reusable checklist and fictional examples for checking new and existing group memberships. |
 | [Beinecke PDF Requesting Instructions](/beinecke_pdf_requesting_instructions) | Will Nyarko | ArchivesSpace / EAD3-to-PDF-UA | Proposed a stylesheet change directing both reading-room and reproduction requests to Archives at Yale. |
 | [Digital Copy Alt Form Notes](/digital_copy_alt_form_notes) | Will Nyarko | ArchivesSpace | Updated digital-copy request wording on MSSA archival objects. |
 | [Location Change](/location_change) | Kylene Hutchinson | Alma | Updates Holdings locations to new locations without any accidental merges. |
